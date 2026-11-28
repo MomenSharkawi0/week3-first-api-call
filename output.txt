@@ -1,0 +1,28 @@
+===== Run 1: gemini-3.1-flash-lite =====
+
+A token is a small chunk of text, like a word or part of a word, that the model uses to process information. Think of it like a building block that breaks down sentences into pieces the computer can understand. By turning text into these numerical units, the model can predict what comes next in a sequence.
+
+Model:          gemini-3.1-flash-lite
+Input tokens:   36
+Output tokens:  63
+Total tokens:   99
+Estimated cost: $0.000103  (about $0.10 per 1,000 calls)
+
+===== Run 2: gemini-3.5-flash-lite (other model, for comparison) =====
+
+Think of a token as a small chunk of text, like a syllable, part of a word, or even a punctuation mark. When you type something, the AI breaks your sentence down into these little pieces so it can understand them better. It then looks at these tokens to guess and generate the most helpful next word in its response!
+
+Model:          gemini-3.5-flash-lite
+Input tokens:   36
+Output tokens:  67
+Total tokens:   103
+Estimated cost: $0.000178  (about $0.18 per 1,000 calls)
+
+===== Comparison =====
+
+Same prompts, same input tokens (36).
+gemini-3.1-flash-lite: $0.000103 per call (about $0.10 per 1,000 calls)
+gemini-3.5-flash-lite: $0.000178 per call (about $0.18 per 1,000 calls)
+The 3.5 model costs about 1.7 times more because its prices are higher
+(0.30 / 2.50 instead of 0.25 / 1.50 per 1 million tokens).
+On the Gemini free tier my real cost is $0. These are the paid-tier estimates.
